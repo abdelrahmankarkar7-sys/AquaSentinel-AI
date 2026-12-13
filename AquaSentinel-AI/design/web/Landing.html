@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>AquaSentinel AI — نظام ذكي لمراقبة المزارع السمكية</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Readex Pro',sans-serif}
+a{color:#1B7FB8}a:hover{color:#135E8A}
+button,input,select{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="--bg: #F2F7FA; --card: #FFFFFF; --ink: #0B2A3C; --muted: #587285; --line: #E1ECF2; --surf2: #EEF5F9; --blue: #1B7FB8; --ok: #23854A; --okT: #E2F7E9; --warn: #A35F00; --warnT: #FFF1DA; --danger: #C2412F; --dangerT: #FDE5E1; --skyT: #E2F2FB; --shadow: rgba(4,45,75,0.10); min-height: 100vh; background: var(--bg); color: var(--ink); font-family: 'Readex Pro', sans-serif">
+<header style="position: relative; background: #06233A url(../../assets/sea-waves.jpg) center / cover no-repeat; color: #FFFFFF; padding: 0 0 90px">
+  <nav aria-label="روابط الموقع" style="max-width: 1240px; margin: 0 auto; padding: 18px 28px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+    <a href="#" style="display: flex; align-items: center; gap: 10px; color: #FFFFFF; text-decoration: none"><img src="../../assets/logo-badge.png" alt="" width="52" height="52" style="width: 52px; height: 52px; object-fit: contain"><b dir="ltr" style="font-size: 19px">AquaSentinel AI</b></a>
+    <span style="flex-grow: 1"></span>
+    <a href="#how" style="color: #E3F4FC; text-decoration: none; font-size: 15px">إزاي بيشتغل</a>
+    <a href="#features" style="color: #E3F4FC; text-decoration: none; font-size: 15px">المميزات</a>
+    <a href="#team" style="color: #E3F4FC; text-decoration: none; font-size: 15px">الفريق</a>
+    <a href="Login.html" style="min-height: 44px; padding: 0 18px; border-radius: 12px; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.4); color: #FFFFFF; text-decoration: none; font-size: 15px; display: flex; align-items: center">تسجيل الدخول</a>
+  </nav>
+  <div style="max-width: 1240px; margin: 0 auto; padding: 40px 28px 20px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap">
+    <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px; text-shadow: 0 2px 8px rgba(0,0,0,0.4)">
+      <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(144,228,166,0.2); border: 1px solid rgba(144,228,166,0.5); font-size: 13px; text-shadow: none">مشروع تخرج · AI + IoT</span>
+      <h1 style="margin: 0; font-size: 50px; line-height: 1.25; font-weight: 700">اعرف الأكسجين في مزرعتك<br><span style="color: #90E4A6">قبل ما يقل</span></h1>
+      <p style="margin: 0; font-size: 19px; line-height: 1.8; color: #E3F4FC; max-width: 560px">AquaSentinel AI بيقيس الحرارة والـ pH والأملاح والعكارة لحظة بلحظة، ونموذج ذكاء اصطناعي بيتوقّع الأكسجين المذاب قبلها بـ 30 دقيقة ويشغّل البدال تلقائياً.</p>
+      <div style="display: flex; gap: 14px; flex-wrap: wrap"><a href="Login.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; border-radius: 16px; background: #89CFF0; color: #08324A; font-size: 17px; font-weight: 700; text-decoration: none">دخول للوحة التحكم</a><a href="Overview.html" style="display: inline-flex; align-items: center; gap: 8px; justify-content: center; min-height: 54px; padding: 0 26px; border-radius: 16px; background: rgba(255,255,255,0.14); border: 1.5px solid #90E4A6; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="12" r="3"></circle><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"></path></svg>تجربة العرض الحي</a></div>
+    </div>
+    <img src="../../assets/logo-badge.png" alt="شعار AquaSentinel AI" width="440" height="440" style="flex: 0 1 440px; width: 440px; max-width: 100%; height: auto; object-fit: contain; filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5))">
+  </div>
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 60px; display: block"><path d="M0 30 C240 64 480 64 720 34 S1200 0 1440 28 L1440 60 L0 60 Z" fill="#F2F7FA"></path><path d="M0 30 C240 64 480 64 720 34 S1200 0 1440 28" fill="none" stroke="#90E4A6" stroke-width="3"></path></svg>
+</header>
+
+<section id="how" style="max-width: 1240px; margin: 0 auto; padding: 70px 28px 20px; display: flex; flex-direction: column; gap: 36px">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center"><span style="font-size: 13px; font-weight: 700; color: var(--ok)">إزاي بيشتغل</span><h2 style="margin: 0; font-size: 32px; font-weight: 700">من الحساس لحد البدال في ثواني</h2><p style="margin: 0; max-width: 620px; font-size: 16px; line-height: 1.7; color: var(--muted)">أربع خطوات بتشتغل لوحدها طول اليوم، من غير ما حد يقعد جنب الحوض.</p></div>
+  <div style="display: flex; align-items: stretch; gap: 12px; flex-wrap: wrap">
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; flex: 1 1 200px">
+      <span style="width: 64px; height: 64px; border-radius: 20px; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><rect x="6" y="6" width="12" height="12" rx="2"></rect><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path></svg></span>
+      <span style="font-size: 12px; font-weight: 700; color: var(--ok)">الخطوة 1</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">حساسات ESP32</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">الحرارة والـ pH والـ TDS والعكارة بتتقاس كل 5 ثوانٍ.</p>
+    </div><span aria-hidden="true" style="color: #89CFF0; flex: 0 0 auto; align-self: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M15 6l-6 6 6 6"></path></svg></span>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; flex: 1 1 200px">
+      <span style="width: 64px; height: 64px; border-radius: 20px; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1 0 8z"></path></svg></span>
+      <span style="font-size: 12px; font-weight: 700; color: var(--ok)">الخطوة 2</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">Firebase Cloud</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">القراءات بتتبعت لحظياً لقاعدة بيانات في السحابة.</p>
+    </div><span aria-hidden="true" style="color: #89CFF0; flex: 0 0 auto; align-self: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M15 6l-6 6 6 6"></path></svg></span>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; flex: 1 1 200px">
+      <span style="width: 64px; height: 64px; border-radius: 20px; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path></svg></span>
+      <span style="font-size: 12px; font-weight: 700; color: var(--ok)">الخطوة 3</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">نموذج ML</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">بيقدّر الأكسجين المذاب ويتوقّعه بعد 30 دقيقة.</p>
+    </div><span aria-hidden="true" style="color: #89CFF0; flex: 0 0 auto; align-self: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M15 6l-6 6 6 6"></path></svg></span>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; flex: 1 1 200px">
+      <span style="width: 64px; height: 64px; border-radius: 20px; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="12" r="2"></circle><path d="M12 10c0-4 2-7 4-7s1 5-2 8"></path><path d="M14 12c4 0 7 2 7 4s-5 1-8-2"></path><path d="M12 14c0 4-2 7-4 7s-1-5 2-8"></path><path d="M10 12c-4 0-7-2-7-4s5-1 8 2"></path></svg></span>
+      <span style="font-size: 12px; font-weight: 700; color: var(--ok)">الخطوة 4</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">تهوية تلقائية</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">البدال بيشتغل لوحده، وإشعار بيوصل للموبايل والويب.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features" style="max-width: 1240px; margin: 0 auto; padding: 60px 28px 20px; display: flex; flex-direction: column; gap: 36px">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center"><span style="font-size: 13px; font-weight: 700; color: var(--ok)">المميزات</span><h2 style="margin: 0; font-size: 32px; font-weight: 700">كل اللي المزارع محتاجه في مكان واحد</h2><p style="margin: 0; max-width: 620px; font-size: 16px; line-height: 1.7; color: var(--muted)">تطبيق موبايل وموقع ويب بنفس الحساب ونفس البيانات.</p></div>
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(144,228,166,0.25); color: var(--ok); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="12" r="3"></circle><path d="M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"></path></svg></span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">قراءات لحظية</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">أربع حساسات بتظهر قراءتها كل 5 ثوانٍ، ومعاها حالة كل قراءة.</p>
+    </div>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(144,228,166,0.25); color: var(--ok); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path></svg></span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">توقّع الأكسجين</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">من غير حساس أكسجين غالي: النموذج بيحسبه من الحساسات التانية.</p>
+    </div>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(144,228,166,0.25); color: var(--ok); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="12" r="2"></circle><path d="M12 10c0-4 2-7 4-7s1 5-2 8"></path><path d="M14 12c4 0 7 2 7 4s-5 1-8-2"></path><path d="M12 14c0 4-2 7-4 7s-1-5 2-8"></path><path d="M10 12c-4 0-7-2-7-4s5-1 8 2"></path></svg></span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">تحكم في البدال</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">تشغيل تلقائي لما الأكسجين يقل، أو تحكم يدوي من الموبايل.</p>
+    </div>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(144,228,166,0.25); color: var(--ok); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10 21h4"></path></svg></span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">إشعارات فورية</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">الإنذار بيوصل على الموبايل حتى لو التطبيق مقفول.</p>
+    </div>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(144,228,166,0.25); color: var(--ok); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 3a9 9 0 1 0 9 9h-9z"></path><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"></path></svg></span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">تقرير أسبوعي</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">استهلاك الكهرباء والمياه ونسب الحساسات في رسوم بسيطة.</p>
+    </div>
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 10px">
+      <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(144,228,166,0.25); color: var(--ok); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M2 12c3-5 8-6 12-3l4-3v12l-4-3c-4 3-9 2-12-3z"></path></svg></span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 700">أكتر من حوض</h3>
+      <p style="margin: 0; font-size: 14px; line-height: 1.7; color: var(--muted)">تابع كل أحواض المزرعة من شاشة واحدة.</p>
+    </div>
+  </div>
+  <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; padding-top: 20px">
+    <figure style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px">
+      <div style="width: 240px; height: 500px; border-radius: 36px; background: #0B1F2E; padding: 10px; box-sizing: border-box; box-shadow: 0 20px 50px rgba(4,45,75,0.35)">
+        <div style="width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: #F2F7FA; display: flex; flex-direction: column"><div style="background: #06233A url(../../assets/sea-waves.jpg) center / cover; padding: 16px 14px 22px; display: flex; align-items: center; gap: 8px; color: #FFFFFF"><img src="../../assets/logo-badge.png" alt="" width="34" height="34" style="width: 34px; height: 34px; object-fit: contain"><b style="font-size: 14px">حوض رقم 1</b></div><div style="padding: 10px; display: flex; flex-direction: column; gap: 8px">
+  <div style="background: #FFFFFF; border-radius: 14px; padding: 10px; display: flex; align-items: center; gap: 10px; border: 1.5px solid #89CFF0"><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="21" fill="none" stroke="#EEF5F9" stroke-width="6"></circle><circle cx="27" cy="27" r="21" fill="none" stroke="#89CFF0" stroke-width="6" stroke-dasharray="82 132" transform="rotate(-90 27 27)"></circle><text x="27" y="31" text-anchor="middle" font-size="12" font-weight="700" fill="#0B2A3C" font-family="Readex Pro">6.2</text></svg><div style="display: flex; flex-direction: column"><span style="font-size: 10px; color: #587285">الأكسجين (AI)</span><b style="font-size: 12px; color: #A35F00">بعد 30 د: 4.8</b></div></div>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px"><div style="background: #FFFFFF; border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0 3px 8px rgba(4,45,75,0.1)"><span style="font-size: 9px; color: #587285">الحرارة</span><b dir="ltr" style="font-size: 16px; color: #0B2A3C">27.4</b><span style="font-size: 9px; color: #23854A">طبيعي</span></div><div style="background: #FFFFFF; border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0 3px 8px rgba(4,45,75,0.1)"><span style="font-size: 9px; color: #587285">pH</span><b dir="ltr" style="font-size: 16px; color: #0B2A3C">7.6</b><span style="font-size: 9px; color: #23854A">طبيعي</span></div><div style="background: #FFFFFF; border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0 3px 8px rgba(4,45,75,0.1)"><span style="font-size: 9px; color: #587285">TDS</span><b dir="ltr" style="font-size: 16px; color: #0B2A3C">420</b><span style="font-size: 9px; color: #A35F00">مرتفع</span></div><div style="background: #FFFFFF; border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 2px; box-shadow: 0 3px 8px rgba(4,45,75,0.1)"><span style="font-size: 9px; color: #587285">العكارة</span><b dir="ltr" style="font-size: 16px; color: #0B2A3C">18</b><span style="font-size: 9px; color: #23854A">طبيعي</span></div></div>
+</div></div>
+      </div>
+      <figcaption style="font-size: 14px; font-weight: 600; color: var(--muted)">لوحة الحوض</figcaption>
+    </figure><figure style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px">
+      <div style="width: 240px; height: 500px; border-radius: 36px; background: #0B1F2E; padding: 10px; box-sizing: border-box; box-shadow: 0 20px 50px rgba(4,45,75,0.35)">
+        <div style="width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: #F2F7FA; display: flex; flex-direction: column"><div style="background: #06233A url(../../assets/sea-waves.jpg) center / cover; padding: 16px 14px 22px; display: flex; align-items: center; gap: 8px; color: #FFFFFF"><img src="../../assets/logo-badge.png" alt="" width="34" height="34" style="width: 34px; height: 34px; object-fit: contain"><b style="font-size: 14px">التقرير الأسبوعي</b></div><div style="padding: 10px; display: flex; flex-direction: column; gap: 8px">
+  <div style="background: #FFFFFF; border-radius: 14px; padding: 10px; display: flex; align-items: center; gap: 10px"><svg width="74" height="74" viewBox="0 0 74 74" aria-hidden="true" style="flex-shrink: 0"><path d="M37.0 37.0 L37.00 0.00 A37.0 37.0 0 0 1 64.88 12.67 Z" fill="#89CFF0" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L64.88 12.67 A37.0 37.0 0 0 1 72.83 27.77 Z" fill="#90E4A6" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L72.83 27.77 A37.0 37.0 0 0 1 54.88 69.40 Z" fill="#1B7FB8" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L54.88 69.40 A37.0 37.0 0 0 1 32.70 73.75 Z" fill="#23854A" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L32.70 73.75 A37.0 37.0 0 0 1 1.99 25.02 Z" fill="#FFC15E" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L1.99 25.02 A37.0 37.0 0 0 1 23.01 2.75 Z" fill="#5BC0BE" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L23.01 2.75 A37.0 37.0 0 0 1 37.00 0.00 Z" fill="#0B4F71" style="stroke: var(--card)" stroke-width="2"></path><circle cx="37.0" cy="37.0" r="21.459999999999997" style="fill: var(--card)"></circle></svg><div style="display: flex; flex-direction: column"><span style="font-size: 10px; color: #587285">كهرباء البدال</span><b style="font-size: 14px; color: #0B2A3C">7.9 kWh</b></div></div>
+  <div style="background: #FFFFFF; border-radius: 14px; padding: 10px; display: flex; align-items: center; gap: 10px"><svg width="74" height="74" viewBox="0 0 74 74" aria-hidden="true" style="flex-shrink: 0"><path d="M37.0 37.0 L37.00 0.00 A37.0 37.0 0 0 1 72.19 48.43 Z" fill="#89CFF0" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L72.19 48.43 A37.0 37.0 0 0 1 37.00 74.00 Z" fill="#1B7FB8" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L37.00 74.00 A37.0 37.0 0 0 1 10.84 10.84 Z" fill="#FFC15E" style="stroke: var(--card)" stroke-width="2"></path><path d="M37.0 37.0 L10.84 10.84 A37.0 37.0 0 0 1 37.00 0.00 Z" fill="#0B4F71" style="stroke: var(--card)" stroke-width="2"></path><circle cx="37.0" cy="37.0" r="21.459999999999997" style="fill: var(--card)"></circle></svg><div style="display: flex; flex-direction: column"><span style="font-size: 10px; color: #587285">مياه الأحواض</span><b style="font-size: 14px; color: #0B2A3C">40 m³</b></div></div>
+</div></div>
+      </div>
+      <figcaption style="font-size: 14px; font-weight: 600; color: var(--muted)">التقرير الأسبوعي</figcaption>
+    </figure><figure style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px">
+      <div style="width: 240px; height: 500px; border-radius: 36px; background: #0B1F2E; padding: 10px; box-sizing: border-box; box-shadow: 0 20px 50px rgba(4,45,75,0.35)">
+        <div style="width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: #F2F7FA; display: flex; flex-direction: column"><div style="flex-grow: 1; background: #06233A url(../../assets/sea-waves.jpg) center / cover; display: flex; flex-direction: column; padding: 40px 10px 10px; gap: 8px; color: #FFFFFF">
+  <b dir="ltr" style="text-align: center; font-size: 40px; font-weight: 600">10:42</b>
+  <div style="background: rgba(255,255,255,0.88); color: #0B1F2E; border-radius: 16px; padding: 10px; display: flex; flex-direction: column; gap: 3px"><span style="display: flex; align-items: center; gap: 6px; font-size: 9px; color: #4A5C6B"><img src="../../assets/logo-badge.png" alt="" width="16" height="16" style="width: 16px; height: 16px; object-fit: contain">AquaSentinel AI · الآن</span><b style="font-size: 11px">⚠️ الأكسجين هيقل في حوض 1</b><span style="font-size: 10px; line-height: 1.5">التوقع 4.8 mg/L بعد 30 دقيقة. البدال اشتغل تلقائياً.</span></div>
+</div></div>
+      </div>
+      <figcaption style="font-size: 14px; font-weight: 600; color: var(--muted)">إشعار على الموبايل</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="team" style="max-width: 1240px; margin: 0 auto; padding: 60px 28px 70px; display: flex; flex-direction: column; gap: 36px">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center"><span style="font-size: 13px; font-weight: 700; color: var(--ok)">فريق المشروع</span><h2 style="margin: 0; font-size: 32px; font-weight: 700">اللي عملوا AquaSentinel AI</h2><p style="margin: 0; max-width: 620px; font-size: 16px; line-height: 1.7; color: var(--muted)">مشروع تخرج · [اسم الكلية والقسم] · تحت إشراف [اسم المشرف]</p></div>
+  <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+    <div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+      <span style="width: 72px; height: 72px; border-radius: 50%; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg></span>
+      <b style="font-size: 15px">[اسم عضو الفريق]</b><span style="font-size: 13px; color: var(--muted)">[الدور: هاردوير و ESP32]</span>
+    </div><div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+      <span style="width: 72px; height: 72px; border-radius: 50%; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg></span>
+      <b style="font-size: 15px">[اسم عضو الفريق]</b><span style="font-size: 13px; color: var(--muted)">[الدور: نموذج الذكاء الاصطناعي]</span>
+    </div><div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+      <span style="width: 72px; height: 72px; border-radius: 50%; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg></span>
+      <b style="font-size: 15px">[اسم عضو الفريق]</b><span style="font-size: 13px; color: var(--muted)">[الدور: تطبيق الموبايل]</span>
+    </div><div style="background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 6px 18px var(--shadow); padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+      <span style="width: 72px; height: 72px; border-radius: 50%; background: var(--skyT); color: var(--blue); display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg></span>
+      <b style="font-size: 15px">[اسم عضو الفريق]</b><span style="font-size: 13px; color: var(--muted)">[الدور: موقع الويب]</span>
+    </div>
+  </div>
+</section>
+
+<footer style="background: #06233A; color: #CFE6F2; padding: 26px 28px">
+  <div style="max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+    <img src="../../assets/logo-badge.png" alt="" width="44" height="44" style="width: 44px; height: 44px; object-fit: contain"><b dir="ltr" style="color: #FFFFFF">AquaSentinel AI</b>
+    <span style="flex-grow: 1"></span><span style="font-size: 13px">AI-Powered Smart Aquaculture Monitoring and Control System</span>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

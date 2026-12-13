@@ -1,0 +1,48 @@
+name: aquasentinel_ai
+description: "AquaSentinel AI — AI-Powered Smart Aquaculture Monitoring and Control System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  fl_chart: ^0.69.0
+  google_fonts: ^6.2.1
+  intl: any
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  firebase_database: ^11.1.6
+  firebase_messaging: ^15.1.5
+  flutter_local_notifications: ^18.0.1
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  share_plus: ^10.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/logo-badge.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#06233A"
+  adaptive_icon_foreground: "assets/logo-badge.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sea-waves.jpg
+    - assets/logo-icon.png
+    - assets/logo-badge.png
