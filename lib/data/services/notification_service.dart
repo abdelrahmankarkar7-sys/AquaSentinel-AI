@@ -88,7 +88,9 @@ class NotificationService {
       badge: true,
       sound: true,
     );
-    await messaging.subscribeToTopic('pond_alerts');
+    messaging.subscribeToTopic('pond_alerts').catchError((Object e) {
+      debugPrint('FCM topic subscription skipped: $e');
+    });
 
     FirebaseMessaging.onMessage.listen((RemoteMessage message) {
       final n = message.notification;

@@ -1,0 +1,54 @@
+{
+  "ponds": {
+    "pond_1": {
+      "name": "حوض رقم 1",
+      "device": {
+        "id": "ESP32-01",
+        "online": true,
+        "lastSeen": 1733500000
+      },
+      "live": {
+        "temp": 27.4,
+        "ph": 7.6,
+        "tds": 380,
+        "turb": 18,
+        "ts": 1733500000
+      },
+      "ai": {
+        "do_now": 6.2,
+        "do_30min": 5.6,
+        "water_quality": "good",
+        "ts": 1733500000
+      },
+      "aerator": {
+        "mode": "auto",
+        "manual_on": false,
+        "state": false,
+        "start_below": 4.5,
+        "stop_at": 5.5,
+        "power_kw": 0.75
+      },
+      "thresholds": {
+        "temp": {
+          "min": 24,
+          "max": 30
+        },
+        "ph": {
+          "min": 6.5,
+          "max": 8.5
+        },
+        "tds": {
+          "max": 400
+        },
+        "turb": {
+          "max": 50
+        },
+        "do_danger": 4.0
+      },
+      "water_daily": {},
+      "history": {},
+      "alerts": {}
+    }
+  },
+  "users": {}
+}

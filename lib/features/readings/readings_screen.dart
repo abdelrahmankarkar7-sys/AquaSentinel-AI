@@ -1,12 +1,9 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:path_provider/path_provider.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../../core/constants/sensor_meta.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/utils/csv_share.dart';
 import '../../core/utils/formatters.dart';
 import '../../data/models/pond_reading.dart';
 import '../../data/models/pond_state.dart';
@@ -54,14 +51,11 @@ Future<void> exportReadingsCsv(
       );
     }
 
-    final dir = await getTemporaryDirectory();
     final stamp = DateTime.now().millisecondsSinceEpoch;
-    final file = File('${dir.path}/aquasentinel_readings_$stamp.csv');
-    await file.writeAsString(buffer.toString());
-
-    await Share.shareXFiles(
-      [XFile(file.path, mimeType: 'text/csv')],
-      text: 'قراءات ${pond.name} — AquaSentinel AI',
+    await shareCsvContent(
+      csvContent: buffer.toString(),
+      fileName: 'aquasentinel_readings_$stamp.csv',
+      shareText: 'قراءات ${pond.name} — AquaSentinel AI',
     );
   } catch (e) {
     if (!context.mounted) return;

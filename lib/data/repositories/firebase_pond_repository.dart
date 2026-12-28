@@ -1,5 +1,7 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_database/firebase_database.dart';
 
+import '../../core/config/app_config.dart';
 import '../../core/utils/weekly_report_builder.dart';
 import '../models/aerator_state.dart';
 import '../models/alert_model.dart';
@@ -12,7 +14,11 @@ import 'pond_repository.dart';
 /// Live Firebase Realtime Database repository matching the `/ponds/{pondId}` contract.
 class FirebasePondRepository implements PondRepository {
   FirebasePondRepository({FirebaseDatabase? database})
-      : _db = database ?? FirebaseDatabase.instance;
+      : _db = database ??
+            FirebaseDatabase.instanceFor(
+              app: Firebase.app(),
+              databaseURL: AppConfig.firebaseDatabaseUrl,
+            );
 
   final FirebaseDatabase _db;
 

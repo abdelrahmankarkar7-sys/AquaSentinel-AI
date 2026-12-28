@@ -5,8 +5,12 @@ class AppConfig {
   /// Toggle between the built-in realistic mock data stream and live Firebase
   /// Realtime Database + Firebase Auth + FCM.
   ///
-  /// Set to `false` once Firebase is configured via `flutterfire configure`.
-  static const bool useMockData = true;
+  /// Set to `false` once Firebase is configured via `google-services.json`.
+  static const bool useMockData = false;
+
+  /// Firebase Realtime Database URL for this project.
+  static const String firebaseDatabaseUrl =
+      'https://aquasentinel-ai-9b549-default-rtdb.europe-west1.firebasedatabase.app';
 
   /// Default pond identifier used on single-pond demo setups.
   static const String defaultPondId = 'pond_1';

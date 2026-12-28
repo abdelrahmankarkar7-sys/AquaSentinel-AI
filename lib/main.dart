@@ -14,9 +14,12 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   if (!AppConfig.useMockData) {
-    await Firebase.initializeApp();
+    try {
+      await Firebase.initializeApp();
+    } catch (e) {
+      debugPrint('Firebase.initializeApp failed: $e');
+    }
   }
-  await NotificationService.initialize();
   final prefs = await SharedPreferences.getInstance();
 
   runApp(
@@ -27,6 +30,9 @@ Future<void> main() async {
       child: const AquaSentinelApp(),
     ),
   );
+
+  // Run notifications setup after first frame so slow network/FCM never blocks startup.
+  NotificationService.initialize();
 }
 
 class AquaSentinelApp extends StatelessWidget {

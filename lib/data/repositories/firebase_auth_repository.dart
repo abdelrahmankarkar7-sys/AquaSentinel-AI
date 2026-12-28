@@ -1,4 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_database/firebase_database.dart';
 
 import '../../core/config/app_config.dart';
@@ -11,7 +12,11 @@ class FirebaseAuthRepository implements AuthRepository {
     FirebaseAuth? auth,
     FirebaseDatabase? database,
   })  : _auth = auth ?? FirebaseAuth.instance,
-        _db = database ?? FirebaseDatabase.instance;
+        _db = database ??
+            FirebaseDatabase.instanceFor(
+              app: Firebase.app(),
+              databaseURL: AppConfig.firebaseDatabaseUrl,
+            );
 
   final FirebaseAuth _auth;
   final FirebaseDatabase _db;

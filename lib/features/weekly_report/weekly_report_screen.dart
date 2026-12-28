@@ -1,12 +1,9 @@
-import 'dart:io';
-
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:path_provider/path_provider.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../core/utils/csv_share.dart';
 import '../../data/models/pond_state.dart';
 import '../../data/models/weekly_report_model.dart';
 import '../../providers/app_providers.dart';
@@ -49,14 +46,11 @@ Future<void> exportWeeklyReportCsv(
       );
     }
 
-    final dir = await getTemporaryDirectory();
     final stamp = DateTime.now().millisecondsSinceEpoch;
-    final file = File('${dir.path}/aquasentinel_weekly_report_$stamp.csv');
-    await file.writeAsString(buffer.toString());
-
-    await Share.shareXFiles(
-      [XFile(file.path, mimeType: 'text/csv')],
-      text: 'التقرير الأسبوعي ${pond.name} — AquaSentinel AI',
+    await shareCsvContent(
+      csvContent: buffer.toString(),
+      fileName: 'aquasentinel_weekly_report_$stamp.csv',
+      shareText: 'التقرير الأسبوعي ${pond.name} — AquaSentinel AI',
     );
   } catch (e) {
     if (!context.mounted) return;
